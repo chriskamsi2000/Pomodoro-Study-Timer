@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Timer & Exam Countdown</title>
+    <link rel="stylesheet" href="pomodoro.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Study Timer & Exam Countdown</h1>
+
+        <div class="section">
+            <h2>Pomodoro Timer</h2>
+            <div class="timer-display" id="pomodoro-timer">25:00</div>
+            <div class="mode" id="mode">Work Session</div>
+            <div class="buttons">
+                <button id="start-pause" class="primary-btn">Start</button>
+                <button id="reset" class="primary-btn">Reset</button>
+            </div>
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Exam Countdown</h2>
+            <div class="exam-input">
+                <label for="exam-date">Exam Date & Time:</label>
+                <input type="datetime-local" id="exam-date">
+                <button id="set-exam" class="accent-btn">Set Exam</button>
+            </div>
+            <div class="countdown-display" id="countdown">Set your exam date to see countdown</div>
+        </div>
+    </div>
+
+    <script src="pomodoro.js"></script>
+</body>
+
+</html>
